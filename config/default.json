@@ -1,0 +1,28 @@
+{
+  "candidates": 3,
+  "max_retries": 2,
+  "language": "Korean",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "device_map": "cuda:0",
+  "dtype": "bfloat16",
+  "attn": "auto",
+  "automatic_max_intensity": 0.70,
+  "enable_g2p": true,
+  "descriptive_g2p": false,
+  "normalize_north_korean_spelling": false,
+  "asr_enabled": true,
+  "require_asr_for_lock": true,
+  "speaker_qc_enabled": false,
+  "min_pronunciation": 0.88,
+  "min_audio_quality": 0.70,
+  "min_speaker_similarity": 0.72,
+  "max_clipping_ratio": 0.002,
+  "weights": {
+    "pronunciation": 0.35,
+    "speaker": 0.20,
+    "audio_quality": 0.15,
+    "emotion": 0.15,
+    "prosody": 0.10,
+    "duration": 0.05
+  }
+}

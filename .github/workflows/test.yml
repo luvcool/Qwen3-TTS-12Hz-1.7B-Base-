@@ -1,0 +1,22 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install core + tests
+        run: python -m pip install -U pip && pip install -e ".[dev,api]"
+      - name: Unit and integration tests
+        run: pytest -q
+      - name: Compile check
+        run: python -m compileall -q src tests
+      - name: CLI smoke test
+        run: qwen3-korean-guard prepare --text "H3 모델 3개와 PLC 2대를 테스트한다."

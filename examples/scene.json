@@ -1,0 +1,12 @@
+{
+  "id": "scene_012_shot_004",
+  "character": "miho",
+  "text": "도혁아... 넌 처음부터 알고 있었어?",
+  "emotion": {
+    "primary": "hurt",
+    "secondary": "anger",
+    "intensity": 0.46,
+    "control": 0.78,
+    "crying": 0.18
+  }
+}

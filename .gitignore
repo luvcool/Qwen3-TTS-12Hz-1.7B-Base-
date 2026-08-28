@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/
+*.wav
+*.flac
+*.mp3
+models/
+voices/**/*.wav
+voices/**/*.flac
+voices/**/*.mp3
+!voices/manifest.example.json
+.DS_Store

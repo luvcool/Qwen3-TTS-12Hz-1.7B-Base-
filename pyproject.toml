@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen3-korean-drama-guard"
+version = "1.0.0"
+description = "Korean pronunciation, emotion-reference, candidate ranking, and QC reliability harness for Qwen3-TTS Base voice cloning."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "luvcool"}]
+keywords = ["qwen3-tts", "korean", "tts", "voice-cloning", "drama", "quality-control"]
+dependencies = [
+  "numpy>=1.26",
+  "soundfile>=0.12",
+]
+
+[project.optional-dependencies]
+tts = ["qwen-tts"]
+korean = ["g2pk"]
+qc = ["faster-whisper>=1.0"]
+speaker = ["speechbrain>=1.0"]
+api = ["fastapi>=0.110", "uvicorn>=0.27"]
+full = ["qwen-tts", "g2pk", "faster-whisper>=1.0", "speechbrain>=1.0", "fastapi>=0.110", "uvicorn>=0.27"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+qwen3-korean-guard = "qwen3_korean_guard.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

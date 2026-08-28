@@ -1,0 +1,9 @@
+{
+  "character": "miho",
+  "references": [
+    {"path": "miho/neutral.wav", "text": "오늘은 조금 일찍 왔네.", "emotion": "neutral", "intensity": 0.05, "control": 0.90},
+    {"path": "miho/anger_low.wav", "text": "지금 무슨 말을 하는 거야?", "emotion": "anger", "intensity": 0.30, "control": 0.90},
+    {"path": "miho/anger_mid.wav", "text": "그만해. 더는 듣고 싶지 않아.", "emotion": "anger", "intensity": 0.55, "control": 0.78},
+    {"path": "miho/sad_mid.wav", "text": "내가 널 정말 믿었는데.", "emotion": "sadness", "intensity": 0.50, "control": 0.72}
+  ]
+}
